@@ -1,0 +1,43 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+*.egg-info/
+
+# Local install state & secrets (never commit)
+nemoclaw/hermes-voice.env
+nemoclaw/hermes-workspace.env
+nemoclaw/lisa-chat-model.env
+nemoclaw/.lisa-bootstrap.json
+nemoclaw/.lisa-install.state
+nemoclaw/*.bak
+*.env
+!.env.example
+!nemoclaw/*.env.example
+
+# TLS / keys
+certs/
+*.key
+*.pem
+*.crt
+!network/nginx/*.conf
+
+# GPU model caches (multi-GB)
+assets/hf_cache/
+assets/xtts_tts_data/
+assets/xtts_hf_cache/
+assets/manifest.json
+
+# Editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+*.log
+/tmp/
+
+# Accidental copies
+docs/capture-workspace-screenshots.py
+third_party/
+hermes_stack.sh

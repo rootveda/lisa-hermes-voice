@@ -1,0 +1,32 @@
+=== Lisa stack verification ===
+  Project:   /path/to/lisa-hermes-voice
+  Workspace: ~/hermes-workspace
+
+── Install artifacts
+  ✓ Chat model env (ollama/gemma4:e2b-gpu-32k)
+  ✓ Install checkpoint present
+  ✓ Lisa Python .venv
+  ✓ Workspace API token (.env)
+  ✓ Workspace bootstrap marker (session main)
+
+── Hermes gateway ↔ Ollama (required for chat)
+  ✓ Ollama responding :11434
+  ✓ Ollama model tag installed (gemma4:e2b-gpu-32k)
+  ✓ Hermes config wired to Ollama (~/.hermes/config.yaml)
+
+── Lisa voice (Workspace send-stream auth)
+  ✓ Workspace password available for voice bridge
+  ✓ Voice bridge can mint Workspace session (HERMES_WORKSPACE_PASSWORD)
+
+── Running services
+  Health checks (loopback only):
+    ✓ Hermes gateway   http://127.0.0.1:8642/health
+    ! Hermes dashboard http://127.0.0.1:9119/api/status
+    ✓ Gateway models   /v1/models (token accepted)
+    ✓ Gateway chat     inference OK
+    ✓ Hermes Workspace http://127.0.0.1:13000/
+    ✓ Lisa voice bridge http://127.0.0.1:7861/health
+    ! LAN HTTPS proxy  https://127.0.0.1:13080/ (optional — sudo ./network/scripts/network-proxy.sh install)
+
+RESULT: READY — chat and core services should work.
+  Open: http://127.0.0.1:13000/chat/main

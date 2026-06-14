@@ -1,0 +1,28 @@
+{
+  "id": "lisa-hermes-voice",
+  "name": "Lisa — Hermes Voice",
+  "version": "1.0.0",
+  "description": "GPU voice installer for Hermes Workspace (Nemotron ASR + XTTS + Lisa hook). Hermes must be installed separately.",
+  "author": "ABHAY",
+  "inference_device": "cuda",
+  "env_template": "nemoclaw/hermes-voice.env.example",
+  "assets_dir": "assets",
+  "services": [
+    { "id": "nemotron-asr", "ports": [8080], "health": "http://127.0.0.1:8080/health", "gpu": true },
+    { "id": "xtts-tts", "ports": [80], "health": "http://127.0.0.1:80/studio_speakers", "gpu": true },
+    { "id": "voice-bridge", "ports": [7861], "health": "http://127.0.0.1:7861/health", "gpu": false }
+  ],
+  "workspace_hook": "packages/hermes-voice-workspace",
+  "install_scripts": {
+    "full": "scripts/install.sh",
+    "integrate": "scripts/integrate-workspace-voice.sh",
+    "hermes_workspace": "scripts/install-hermes-workspace.sh",
+    "assets": "scripts/install-voice-assets.sh",
+    "voice_stack": "scripts/voice_stack.sh"
+  },
+  "llm_policy": {
+    "mode": "workspace_bridge",
+    "require_session_model": true,
+    "direct_llm_allowed": false
+  }
+}

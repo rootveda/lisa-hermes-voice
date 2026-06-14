@@ -3,10 +3,19 @@
 [![GPU](https://img.shields.io/badge/GPU-NVIDIA-green.svg)](docs/INSTALL.md)
 [![Hermes](https://img.shields.io/badge/Hermes-Workspace-orange.svg)](https://github.com/outsourc-e/hermes-workspace)
 
+```
+    ██╗     ██╗███████╗ █████╗     ███████╗ ██████╗ ██████╗     ██╗  ██╗███████╗██████╗ ███╗   ███╗███████╗███████╗
+    ██║     ██║██╔════╝██╔══██╗    ██╔════╝██╔═══██╗██╔══██╗    ██║  ██║██╔════╝██╔══██╗████╗ ████║██╔════╝██╔════╝
+    ██║     ██║███████╗███████║    █████╗  ██║   ██║██████╔╝    ███████║█████╗  ██████╔╝██╔████╔██║█████╗  ███████╗
+    ██║     ██║╚════██║██╔══██║    ██╔══╝  ██║   ██║██╔══██╗    ██╔══██║██╔══╝  ██╔══██╗██║╚██╔╝██║██╔══╝  ╚════██║
+    ███████╗██║███████║██║  ██║    ██║     ╚██████╔╝██║  ██║    ██║  ██║███████╗██║  ██║██║ ╚═╝ ██║███████╗███████║
+    ╚══════╝╚═╝╚══════╝╚═╝  ╚═╝    ╚═╝      ╚═════╝ ╚═╝  ╚═╝    ╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚══════╝
+
+              Lisa for Hermes  ·  GPU voice (ASR + TTS + chat bridge)  ·  ABHAY
+```
+
 **One-shot GPU voice installer for [Hermes Workspace](https://github.com/outsourc-e/hermes-workspace).**  
 Local stack: **Nemotron ASR** + **Coqui XTTS** + WebSocket bridge. LLM = **the Ollama model you pick in Workspace chat** (under 20B).
-
-ABHAY
 
 > **Hermes Workspace is installed separately** (or by this installer). This repo is the Lisa voice layer + guided install — not a fork of Hermes.
 
